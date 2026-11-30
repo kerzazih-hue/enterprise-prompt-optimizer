@@ -1,0 +1,5 @@
+Prompt_ID,Category,Agent_Rule_Name,Trigger_Condition,Action_Scope
+PRM-01,CRM & Outreach,Draft Client Follow-Up,"Trigger when an RM requests a post-call summary or notes review.","Create an internal email draft ONLY—never send externally without human approval."
+PRM-02,CRM & Outreach,Send Confirmed Event Invite,"Trigger ONLY when the recipient explicitly confirms availability and requests a calendar invite.","Dispatch external calendar invite and venue details."
+PRM-03,Advisory & Sales,Show Illustrative Portfolio Options,"Trigger during internal preparation or educational market updates.","Present general asset-class comparisons—strictly prohibited from pitching or selling specific securities."
+PRM-04,Compliance & Legal,Pre-Send Regulatory Audit,"Trigger before any external client message leaves the bank.","Screen text for unauthorized guarantees or product pitches and flag violations."
